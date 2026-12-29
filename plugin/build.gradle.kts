@@ -15,7 +15,7 @@ version = "1.7.0-SNAPSHOT"
 pluginBundle {
     website = "https://brainly.com"
     vcsUrl = "https://github.com/brainly/onesky-gradle-plugin"
-    description = "Sync your translations files with OneSky"
+    description = "Sync your translation files with OneSky"
     tags = listOf("android", "onesky", "localization")
 }
 
